@@ -86,6 +86,7 @@ func TestFinding2RacePrevented(t *testing.T) {
 		t.Error("Unexpected state")
 	}
 } // test_finding2_write_after_cleanup verifies writes can fail after cleanup
+
 func TestFinding2WriteAfterCleanup(t *testing.T) {
 	localConn, err := net.ListenPacket("udp", "127.0.0.1:0")
 	if err != nil {

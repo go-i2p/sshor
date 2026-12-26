@@ -118,8 +118,8 @@ func (r *Router) connectRoute(ctx context.Context) error {
 
 // connectHop connects to a single SSH hop
 func (r *Router) connectHop(ctx context.Context, hop SSHHop,
-	prevClient *gossh.Client) (*gossh.Client, error) {
-
+	prevClient *gossh.Client,
+) (*gossh.Client, error) {
 	config := &gossh.ClientConfig{
 		User: hop.User,
 		Auth: []gossh.AuthMethod{
